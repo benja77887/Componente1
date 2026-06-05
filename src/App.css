@@ -1,0 +1,137 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 3rem;
+  color: #29ece3;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 3rem;
+  color: rgb(147, 197, 253);
+  margin: 0px 0 30px;
+}
+
+p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+section {
+  background-color: rgba(255, 255, 255, 0.08);
+  margin: 30px 0;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  font-size: 1.15rem;
+  padding: 10px 0;
+  text-align: left;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+footer {
+  margin-top: 60px;
+  opacity: 0.8;
+  font-size: 1rem;
+}
+
+body {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.75)), 
+                    url('./assets/Fondo.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: rgb(255, 255, 255);
+}
+/*asdasd*/
+nav {
+  background-color: rgba(204, 204, 204, 0.623);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px flex rgb(255, 255, 255);
+}
+
+nav h2 {
+  color: #ffffff;
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+nav ul {
+  list-style:none;
+  display: flex;
+  gap: 30px;
+  margin: 1px;
+  padding: 1px;
+}
+
+nav li {
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: color 0.5s;
+}
+
+nav li:hover {
+  color: #00ff15;
+}
+
+.Card-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.Card {
+  background-color: rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+  border-radius: 92px;
+  padding: 20px;
+  width: 120px;
+  border: 1px flex rgb(255, 255, 255);
+}
+
+.Card h3 {
+  color: rgb(58, 69, 226);
+  margin-bottom: 5px;
+}
+.hero-link {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #ff0000;
+  color: rgb(0, 0, 0);
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+a {
+  color: #00ff0d;
+  text-decoration: none;
+}
+
+.Hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
